@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.swowanders.disneylandexploration1967",
+  "appName": "Disneyland 1967",
+  "webDir": "www",
+  "backgroundColor": "#111111",
+  "android": {
+    "allowMixedContent": false
+  }
+}
